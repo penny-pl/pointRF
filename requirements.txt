@@ -1,0 +1,21 @@
+# Core - Point Cloud Processing
+numpy>=1.24.0
+scipy>=1.10.0
+pyyaml>=6.0
+
+# GUI
+PyQt5>=5.15.0
+matplotlib>=3.7.0
+
+# Data Fetching
+requests>=2.31.0
+
+# Processing
+scikit-learn>=1.2.0
+
+# Optional - Deep Learning
+# torch>=2.0.0
+# open3d>=0.17.0
+
+#penney
+
